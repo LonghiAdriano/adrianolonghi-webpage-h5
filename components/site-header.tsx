@@ -17,8 +17,8 @@ export function SiteHeader() {
           <Image
             src={asset('/images/logo-blanco.png')}
             alt="Adriano Longhi — inicio"
-            width={1080}
-            height={480}
+            width={1920}
+            height={900}
             priority
             className="h-[50px] w-auto max-w-none md:h-[60px]"
           />
