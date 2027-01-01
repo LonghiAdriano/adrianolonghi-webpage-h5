@@ -2,9 +2,9 @@
 
 ## Product intent & audience
 
-- Personal website (Next.js, static export) hosted on GitHub Pages with custom domain `longhi.cl`; owner is non-technical, deploys via GitHub, content and communication in Spanish.
-- Site content includes home, "Sobre mí", a news/updates section ("noticias"), a "Convicciones" text section, and a contact form.
-- Owner wants to edit content easily without touching code.
+- Personal website (Next.js, static export) hosted on GitHub Pages with custom domain `longhi.cl`.
+- Contains at least home + "Sobre mí" pages; personal/portfolio-style site for an individual.
+- Owner is non-technical, deploying via GitHub; content and communication in Spanish.
 
 ## Brand personality & voice
 
@@ -12,19 +12,17 @@
 
 ## Visual design & UX direction
 
-- Static multi-page structure with styles and animations; no specific aesthetic decisions recorded yet.
+- Static multi-page structure (home + about). Site has styles and animations, but no specific aesthetic decisions recorded yet.
 
 ## Decisions, constraints & rationale
 
 - Deployment via GitHub Actions (pushes to `main` auto-build and publish); user must keep Settings → Pages → Source = GitHub Actions.
 - Build must produce a static `index.html` at output root.
-- Fixed "unstyled text" bug: builds must always use root-relative paths (not a repo-subfolder base path) when serving from `longhi.cl`; CNAME-style domain file generated into every publish.
-- Fixed malformed pnpm config (missing `packages` field) that broke installs; frozen-lockfile install expected in CI.
-- Proposed (not yet confirmed) approach for easy editing: move editable content (noticias, textos, contacto) to an online database, plus a private admin page with password authentication using simple forms; public pages read content at request time so changes appear instantly without republishing. Requires auth (credentials must be kept in secure storage, never in code/memory).
-- Simpler alternative offered: editing files directly in the GitHub browser UI, but less comfortable for a non-technical user.
+- Root cause of "unstyled text" bug (fixed): the build used a base path for the repo subfolder (`/adrianolonghi-webpage-h5/`), which breaks asset URLs when served from the custom domain root. Fix: build always with root-relative paths regardless of repo name; CNAME-style custom domain file is generated into every publish so GitHub Pages keeps serving `longhi.cl`.
+- A malformed pnpm config file (missing `packages` field) previously broke installs/builds; fixed. Frozen-lockfile install path expected to work in CI.
+- User hasn't confirmed final preference between `longhi.cl` and the free `github.io` URL, but current setup assumes `longhi.cl`.
 
 ## Open questions & assumptions
 
-- Awaiting user confirmation of the admin-panel + database approach and which sections they want editable (noticias, Convicciones, contact form suggested).
-- DNS records for `longhi.cl` at the registrar are unverified — if the domain doesn't resolve, check DNS.
-- Assumed permanent use of `longhi.cl`; switching to the `github.io` URL would require reintroducing the repo base-path config.
+- Custom DNS records at the registrar for `longhi.cl` are unverified — if the domain still doesn't resolve, DNS setup is the next thing to check.
+- Confirm whether user wants to permanently keep `longhi.cl`; if they switch to `username.github.io/repo`, the base-path config would need to be reintroduced.
