@@ -1,5 +1,5 @@
 import { ArrowUpRight } from 'lucide-react'
-import { SnapWidget } from '@snapwidget/react'
+import { SociableKitEmbed } from '@/components/home/sociablekit-embed'
 import { SectionHeading } from '@/components/tricolor-rule'
 import { contact } from '@/lib/site'
 
@@ -25,11 +25,7 @@ export function News() {
         </div>
 
         <div className="overflow-hidden rounded-md border border-border bg-card p-2 md:p-4">
-          <SnapWidget
-            widgetId="0540929f-5008-43e2-87ea-35ab6b75adb0"
-            aria-label="Publicaciones recientes de Instagram de Adriano Longhi"
-            style={{ aspectRatio: '765/510', paddingBottom: '22px' }}
-          />
+          <SociableKitEmbed embedId="25667817" />
         </div>
       </div>
     </section>
