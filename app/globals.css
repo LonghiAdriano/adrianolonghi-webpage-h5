@@ -1,0 +1,88 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-source-sans), 'Source Sans 3', system-ui, sans-serif;
+  --font-heading: var(--font-archivo), 'Archivo', system-ui, sans-serif;
+  --color-brand-red: var(--brand-red);
+  --color-brand-red-foreground: var(--brand-red-foreground);
+  --color-ink: var(--ink);
+  --color-ink-foreground: var(--ink-foreground);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+:root {
+  color-scheme: light;
+  /* Blanco, azul Chile (#0039A6), rojo Chile (#D52B1E), tinta y gris claro */
+  --background: oklch(0.995 0.002 250);
+  --foreground: oklch(0.22 0.035 262);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.035 262);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.035 262);
+  --primary: oklch(0.4 0.19 262);
+  --primary-foreground: oklch(0.995 0.002 250);
+  --secondary: oklch(0.965 0.008 255);
+  --secondary-foreground: oklch(0.22 0.035 262);
+  --muted: oklch(0.965 0.008 255);
+  --muted-foreground: oklch(0.45 0.03 262);
+  --accent: oklch(0.965 0.008 255);
+  --accent-foreground: oklch(0.22 0.035 262);
+  --destructive: oklch(0.57 0.21 29);
+  --brand-red: oklch(0.57 0.21 29);
+  --brand-red-foreground: oklch(0.995 0.002 250);
+  --ink: oklch(0.22 0.035 262);
+  --ink-foreground: oklch(0.995 0.002 250);
+  --border: oklch(0.9 0.012 258);
+  --input: oklch(0.88 0.014 258);
+  --ring: oklch(0.4 0.19 262);
+  --radius: 0.375rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-heading);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
