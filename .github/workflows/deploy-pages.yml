@@ -34,7 +34,6 @@ jobs:
       - run: pnpm build
         env:
           NEXT_PUBLIC_BASE_PATH: ''
-        env:
           NEXT_PUBLIC_GITHUB_PAGES: 'true'
 
       - run: touch out/.nojekyll && cp CNAME out/
