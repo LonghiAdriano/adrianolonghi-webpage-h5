@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { contact, navLinks } from '@/lib/site'
+import { asset } from '@/lib/base-path'
 import { TricolorRule } from '@/components/tricolor-rule'
 
 export function SiteFooter() {
@@ -11,7 +12,7 @@ export function SiteFooter() {
         <div className="flex flex-col gap-4 md:col-span-2">
           <div className="w-fit rounded-md bg-background p-3">
             <Image
-              src="/images/logo-negro.png"
+              src={asset('/images/logo-negro.png')}
               alt="Adriano Longhi — El futuro de Chile"
               width={1080}
               height={480}

@@ -3,6 +3,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import { cn } from '@/lib/utils'
+import { asset } from '@/lib/base-path'
 
 export const metadata: Metadata = {
   title: 'Sobre mí',
@@ -70,7 +71,7 @@ export default function AboutPage() {
             <article key={chapter.title} className="grid items-start gap-10 md:grid-cols-12 md:gap-14">
               <div className={cn('md:col-span-5', index % 2 === 1 && 'md:order-2')}>
                 <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-muted md:sticky md:top-28">
-                  <Image src={chapter.image} alt={chapter.alt} fill sizes="(min-width: 768px) 40vw, 100vw" className="object-cover" />
+                  <Image src={asset(chapter.image)} alt={chapter.alt} fill sizes="(min-width: 768px) 40vw, 100vw" className="object-cover" />
                 </div>
               </div>
               <div className="flex flex-col gap-5 md:col-span-7">

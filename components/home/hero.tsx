@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
+import { asset } from '@/lib/base-path'
 
 export function Hero() {
   return (
@@ -40,7 +41,7 @@ export function Hero() {
         <div className="relative md:col-span-5 md:self-end">
           <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-t-md border-x-8 border-t-8 border-primary-foreground">
             <Image
-              src="/images/sala-bandera.jpeg"
+              src={asset('/images/sala-bandera.jpeg')}
               alt="Adriano Longhi sentado en la testera de una sala del Congreso, frente a la bandera de Chile"
               fill
               priority

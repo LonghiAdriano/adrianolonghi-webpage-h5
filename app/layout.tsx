@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from 'next'
 import { Archivo, Source_Sans_3 } from 'next/font/google'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
+import { asset } from '@/lib/base-path'
 import './globals.css'
 
 const archivo = Archivo({ subsets: ['latin'], variable: '--font-archivo', weight: ['500', '600', '700', '800'] })
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
     description: 'Al servicio de la ciudadanía. Chile lo construimos entre todos.',
     locale: 'es_CL',
     type: 'website',
-    images: ['/images/sala-bandera.jpeg'],
+    images: [asset('/images/sala-bandera.jpeg')],
   },
 }
 
@@ -46,7 +47,7 @@ export default function RootLayout({
         <SiteHeader />
         <main id="contenido">{children}</main>
         <SiteFooter />
-        {process.env.NODE_ENV === 'production' && <Analytics />}
+        {process.env.NODE_ENV === 'production' && process.env.NEXT_PUBLIC_GITHUB_PAGES !== 'true' && <Analytics />}
       </body>
     </html>
   )
