@@ -16,10 +16,10 @@ export function Hero() {
             id="hero-title"
             className="text-balance text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl"
           >
-            Al servicio de la ciudadanía.
+            Menos discursos, más comunidad.
           </h1>
           <p className="max-w-xl text-pretty text-lg leading-relaxed text-primary-foreground/85 md:text-xl">
-            Una política cercana, transparente y responsable. Chile lo construimos entre todos, y cada voz cuenta.
+            Una política cercana, transparente y responsable, al servicio de la ciudadanía. Chile lo construimos entre todos, y cada voz cuenta.
           </p>
           <div className="flex flex-wrap gap-3">
             <Link

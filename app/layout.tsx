@@ -11,15 +11,15 @@ const sourceSans = Source_Sans_3({ subsets: ['latin'], variable: '--font-source-
 
 export const metadata: Metadata = {
   title: {
-    default: 'Adriano Longhi — El futuro de Chile',
+    default: 'Adriano Longhi — Menos discursos, más comunidad',
     template: '%s · Adriano Longhi',
   },
   description:
     'Sitio oficial de Adriano Longhi Lara. Transparencia, probidad y una política cercana al servicio de la ciudadanía de Las Condes y de Chile.',
   generator: 'v0.app',
   openGraph: {
-    title: 'Adriano Longhi — El futuro de Chile',
-    description: 'Al servicio de la ciudadanía. Chile lo construimos entre todos.',
+    title: 'Adriano Longhi — Menos discursos, más comunidad',
+    description: 'Menos discursos, más comunidad. Al servicio de la ciudadanía de Las Condes y de Chile.',
     locale: 'es_CL',
     type: 'website',
     images: [asset('/images/sala-bandera.jpeg')],

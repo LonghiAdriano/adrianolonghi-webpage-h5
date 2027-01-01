@@ -13,14 +13,14 @@ export function SiteFooter() {
           <div className="w-fit rounded-md bg-background p-3">
             <Image
               src={asset('/images/logo-negro.png')}
-              alt="Adriano Longhi — El futuro de Chile"
-              width={1080}
-              height={480}
-              className="h-14 w-auto"
+              alt="Adriano Longhi — Menos discursos, más comunidad"
+              width={1920}
+              height={900}
+              className="h-16 w-auto"
             />
           </div>
           <p className="max-w-sm leading-relaxed text-ink-foreground/70">
-            Al servicio de la ciudadanía. Chile lo construimos entre todos.
+            Al servicio de la ciudadanía. Chile lo construimos entre todos, y cada voz cuenta.
           </p>
         </div>
 
