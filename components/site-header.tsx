@@ -5,6 +5,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { Menu, X } from 'lucide-react'
 import { navLinks } from '@/lib/site'
+import { asset } from '@/lib/base-path'
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false)
@@ -14,7 +15,7 @@ export function SiteHeader() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 md:h-20 md:px-8">
         <Link href="/" className="flex h-10 items-start overflow-hidden md:h-12" onClick={() => setOpen(false)}>
           <Image
-            src="/images/logo-blanco.png"
+            src={asset('/images/logo-blanco.png')}
             alt="Adriano Longhi — inicio"
             width={1080}
             height={480}
