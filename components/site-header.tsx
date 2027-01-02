@@ -15,7 +15,7 @@ export function SiteHeader() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 md:h-20 md:px-8">
         <Link href="/" className="flex h-10 items-start overflow-hidden md:h-12" onClick={() => setOpen(false)}>
           <Image
-            src={asset('/images/logo-blanco.png')}
+            src={asset('/images/logo-negro.png')}
             alt="Adriano Longhi — inicio"
             width={1920}
             height={900}
